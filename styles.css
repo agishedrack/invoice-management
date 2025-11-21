@@ -1,0 +1,167 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  width: 3%;
+  background-color: rgb(192, 100, 100);
+  gap: 5rem;
+  padding: 3rem 4rem;
+  border-radius: 1rem;
+  align-items: center;
+}
+.all {
+  display: flex;
+  flex-direction: row;
+
+  text-align: center;
+  gap: 6rem;
+  padding-top: 1rem;
+  justify-content: space-between;
+  align-items: center;
+}
+.all1 {
+  display: flex;
+  flex-direction: row;
+  background-color: rgb(180, 194, 194);
+  padding: 0.1rem 3rem;
+  align-items: center;
+
+  justify-content: space-between;
+  border-radius: 0.5rem;
+  gap: 3rem;
+}
+.amt {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  text-align: center;
+  justify-content: space-between;
+  padding-top: 3rem;
+}
+.card-two {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  font-size: larger;
+
+  background-color: rgb(124, 111, 204);
+  color: black;
+  height: auto;
+  width: 40%;
+}
+.subt {
+  display: flex;
+  flex-direction: column;
+  padding-top: 5rem;
+}
+.tot {
+  display: flex;
+  flex-direction: row;
+  align-items: end;
+  text-align: end;
+  justify-content: flex-end;
+
+  font-size: larger;
+  column-gap: 2rem;
+  row-gap: 1rem;
+}
+.bb {
+  padding: 0.5rem 1.75rem;
+  font-size: large;
+  border-radius: 0.5rem;
+  background-color: aqua;
+}
+
+.qty {
+  display: flex;
+  flex-direction: column;
+  padding-top: 5rem;
+  gap: 3rem;
+}
+.g {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+  border: 2px solid rgb(220, 199, 199);
+  color: white;
+}
+.status {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  font-size: larger;
+  color: aqua;
+}
+.inv {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+  gap: 6rem;
+  padding-top: 2rem;
+}
+.i {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  border: 2px solid rgb(220, 199, 199);
+
+  row-gap: 1rem;
+  padding: 0.5rem;
+  font-size: larger;
+}
+.names {
+  display: flex;
+  flex-direction: column;
+  padding: 0.75rem;
+  row-gap: 2rem;
+  text-align: center;
+  padding-top: 7rem;
+}
+.l img {
+  height: 6rem;
+}
+.new a {
+  display: flex;
+  flex-direction: row;
+  background-color: darkturquoise;
+  padding: 0.5rem 2rem;
+  border-radius: 0.75rem;
+  gap: 3rem;
+  align-items: center;
+  text-align: center;
+  height: auto;
+  width: 100%;
+}
+.all1 svg {
+  fill: black;
+}
+.card-one {
+  display: flex;
+  background-color: rgb(82, 175, 175);
+  padding: 2rem 1rem;
+  border-radius: 0.75rem;
+  flex-direction: column;
+  height: auto;
+  width: 30%;
+}
+.container {
+  display: flex;
+  flex-direction: row;
+  height: 100vh;
+  width: 100%;
+  gap: 3rem;
+  padding: 1rem;
+}
+.sidebar svg {
+  fill: black;
+}
